@@ -1,0 +1,12 @@
+.how{
+    cursor: pointer;
+}
+body{
+    background-color: rgb(128, 126, 126);
+    color: rgb(0, 0, 0);
+}
+.submit:active{
+    background-color: rgb(80, 79, 79);
+    border-radius: 4px;
+    font-weight: 300;
+}
